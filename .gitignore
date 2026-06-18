@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+outreach.db
+drafts/
+.env
+.venv/
+__pycache__/
+*.pyc
+job_agent.db
+node_modules/
+frontend/dist/
+output/resumes/*.pdf
