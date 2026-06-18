@@ -1,0 +1,6 @@
+{
+  "person_name": "Priya Sharma",
+  "person_headline": "Engineering Manager, Payments @ Acme",
+  "about_the_job": "We're hiring a Senior Backend Engineer to own our ledger and idempotency layer. You'll work in Go and Postgres, lead the migration off our Django monolith, and partner with the platform team on event-driven infrastructure. 5+ years backend experience required.",
+  "extra_note": ""
+}

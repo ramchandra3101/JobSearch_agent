@@ -1,0 +1,19 @@
+[
+  {
+    "external_id": "seed-1",
+    "title": "Backend Platform Engineer",
+    "company": "Northstar AI",
+    "location": "New York, NY",
+    "remote_policy": "hybrid",
+    "salary": "$150k-$190k",
+    "job_url": "https://example.com/jobs/backend-platform",
+    "source": "mock",
+    "description": "Build Python/FastAPI services, Postgres data models, Docker tooling, observability, and LLM agent workflows.",
+    "required_skills": ["python", "fastapi", "postgres", "docker", "llm", "agents"],
+    "preferred_skills": ["kubernetes", "terraform", "observability"],
+    "seniority": "mid-senior",
+    "sponsorship_hints": "not specified",
+    "application_url": "https://example.com/apply/backend-platform"
+  }
+]
+
