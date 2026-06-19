@@ -11,5 +11,4 @@ __pycache__/
 *.pyc
 job_agent.db
 node_modules/
-frontend/dist/
 output/resumes/*.pdf

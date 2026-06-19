@@ -27,7 +27,6 @@ backend/app/
 backend/tests/     unit and integration tests
 data/resume.tex    source-of-truth resume
 voice/example.md   source-of-truth writing examples
-frontend/          React + TypeScript + Tailwind workspace
 output/resumes/    generated tailored LaTeX resumes
 seed/              demo data
 ```
@@ -49,15 +48,7 @@ Run the API:
 uvicorn backend.app.main:app --reload
 ```
 
-Run the frontend:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open `http://localhost:5173`. The frontend calls `http://localhost:8000/api`.
+The frontend lives in its own repository ("Job Scout Pro", built with Lovable — React + Vite + Tailwind + shadcn/ui). It calls this API at `http://localhost:8000/api` (configurable via its Settings page).
 
 ## Docker Compose
 
@@ -65,7 +56,7 @@ Open `http://localhost:5173`. The frontend calls `http://localhost:8000/api`.
 docker compose up --build
 ```
 
-This starts Postgres using the `pgvector/pgvector` image, FastAPI on port `8000`, and Vite on port `5173`.
+This starts Postgres using the `pgvector/pgvector` image and FastAPI on port `8000`.
 
 ## Tests
 
